@@ -1,0 +1,9 @@
+slug,cve,cwe,project_mode,project_methods,canonical_benchmark_outcome,protocol,enumerated_candidates,refuted_candidates,omitted_unresolved_candidates,p5_asserted_alerts,p5_needs_human_alerts,p5_total_alerts,unisolated_total_alerts,in_cwe_alerts,in_cwe_true_cve_alerts,in_cwe_fp_alerts,in_cwe_asserted_true_cve_alerts,in_cwe_asserted_fp_alerts,true_cve_recalled,fdr_in_cwe_alert_level,fdr_in_cwe_dedup_strict,f1_in_cwe_dedup_strict
+OWASP__json-sanitizer_CVE-2020-13973_1.2.0,CVE-2020-13973,CWE-79,library,49,verified_method,fresh_enumerate_isolated,12,7,0,1,4,5,4,5,4,1,1,0,true,0.200,0.500,0.667
+apache__mina-sshd_CVE-2023-35887_2.9.2,CVE-2023-35887,CWE-22,library,17581,verified_method,same_candidates_controlled,63,43,0,8,12,20,62,8,6,2,4,1,true,0.250,0.667,0.500
+apache__sling-org-apache-sling-xss_CVE-2016-5394_1.0.8,CVE-2016-5394,CWE-79,library,106,verified_method,fresh_enumerate_isolated,12,6,0,0,6,6,15,3,3,0,0,0,true,0.000,0.000,1.000
+jenkinsci__docker-commons-plugin_CVE-2022-20617_1.17,CVE-2022-20617,CWE-78,app,214,collateral_other_bug,fresh_enumerate_isolated,20,11,1,0,8,8,19,1,0,1,0,0,false,1.000,1.000,0.000
+jenkinsci__perfecto-plugin_CVE-2020-2261_1.17,CVE-2020-2261,CWE-78,app,67,verified_method,fresh_enumerate_isolated,12,2,2,0,8,8,6,1,1,0,0,0,true,0.000,0.000,1.000
+jmrozanec__cron-utils_CVE-2021-41269_9.1.5,CVE-2021-41269,CWE-94,library,654,verified_method,fresh_enumerate_isolated,23,7,1,1,14,15,17,8,2,6,0,0,true,0.750,0.857,0.250
+spring-cloud__spring-cloud-gateway_CVE-2022-22947_3.0.6,CVE-2022-22947,CWE-94,app,2210,verified_method,fresh_enumerate_isolated,37,18,3,0,16,16,38,3,1,2,0,0,true,0.667,0.667,0.500
+whitesource__curekit_CVE-2022-23082_1.1.3,CVE-2022-23082,CWE-22,library,34,filtered_location_overlap,fresh_enumerate_isolated,12,5,0,1,6,7,13,1,0,1,0,0,false,1.000,1.000,0.000

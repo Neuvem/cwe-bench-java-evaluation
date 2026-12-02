@@ -1,0 +1,10 @@
+metric,unisolated_harness,isolated_harness,note
+candidates_evaluated,63,63,Identical 63 R1-v2 candidates held fixed across both runs (budget = 100 tool calls/episode)
+episodes_submitting_verdict,1,97,Verification episodes across P2-P4 that submitted a structured verdict within budget
+refuted_candidates,0,43,16 refuted in P2 whole-path flow + 27 refuted in P4 adversarial challenge (68.3% of pool)
+p5_asserted_consumer_dependent,0,8,Library API findings emitted with explicit caller-contract guidance (5 in CWE-22: 4 True-CVE + 1 FP)
+p5_needs_human_queue,62,12,Candidates routed to human review (in case.json pre-P5 contract promotion: 16 needs_human + 4 consumer_dependent)
+p5_total_sarif_alerts,62,20,Total surviving P5 SARIF findings across all classes (-67.7% alert volume)
+in_cwe22_surviving_alerts,27,8,6 of 8 isolated CWE-22 alerts directly implicate CVE-2023-35887 (RootedFileSystemProvider/SftpFileSystemProvider); 2 are non-oracle FPs
+true_cve_recalled,true,true,Exact-method CVE-2023-35887 recall preserved (4 consumer_dependent + 2 needs_human True-CVE paths)
+out_of_scope_lookup_waste_pct,65.0,45.0,Share of verifier graph/symbol tool calls returning SYMBOL_NOT_FOUND / no-match

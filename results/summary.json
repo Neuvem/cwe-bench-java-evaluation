@@ -1,0 +1,149 @@
+{
+  "benchmark": "CWE-Bench-Java",
+  "engine": "Decypher R1-v2 (zero-seed autonomous)",
+  "scoring": "cap-off + path, production-code oracle (with 2 verified upstream oracle corrections), verified for CVE-class and mechanism accuracy",
+  "scorable_N": 104,
+  "project_modes": {
+    "deployable_applications": 60,
+    "standalone_libraries": 44
+  },
+  "recall": {
+    "file_or_method": {
+      "n": 66,
+      "pct": 63.5
+    },
+    "exact_method": {
+      "n": 59,
+      "pct": 56.7
+    },
+    "file_only_hits": 7,
+    "misses": 38,
+    "by_verdict_tier": {
+      "confirmed_or_conditional_app_mode": {
+        "app_denominator": 60,
+        "file_or_method": {
+          "n": 36,
+          "pct_of_apps": 60.0,
+          "pct_of_all_104": 34.6
+        },
+        "exact_method": {
+          "n": 31,
+          "pct_of_apps": 51.7,
+          "pct_of_all_104": 29.8
+        }
+      },
+      "needs_human_library_boundary": {
+        "library_denominator": 44,
+        "file_or_method": {
+          "n": 30,
+          "pct_of_libraries": 68.2,
+          "pct_of_all_104": 28.8
+        },
+        "exact_method": {
+          "n": 28,
+          "pct_of_libraries": 63.6,
+          "pct_of_all_104": 26.9
+        }
+      }
+    }
+  },
+  "triage_and_false_positive_rates": {
+    "measurement_scope": "Empirical full-pool P2->P5 benchmark runs (N=1,193 port-dataflow app candidates + N=59 blind R1-v2 hunt candidates); full P2->P5 LLM judging was not executed on all 18,576 Stage-1 CWE-Bench-Java candidates.",
+    "empirical_port_dataflow_apps": {
+      "benign_candidates_judged": 1192,
+      "confirmed_or_conditional_fp": {
+        "n": 44,
+        "pct": 3.7
+      },
+      "needs_human_routed": {
+        "n": 44,
+        "denominator": 1193,
+        "pct": 3.7
+      },
+      "refuted_or_by_design": {
+        "n": 1104,
+        "denominator": 1193,
+        "pct": 92.5
+      }
+    },
+    "empirical_r1v2_blind_hunt": {
+      "candidates_judged": 59,
+      "refuted": {
+        "n": 30,
+        "pct": 50.8
+      },
+      "needs_human_routed": {
+        "n": 25,
+        "pct": 42.4
+      },
+      "challenge_in_progress": {
+        "n": 4,
+        "pct": 6.8
+      }
+    },
+    "projected_cwebench_confirmed_or_conditional_fpr_range": "5-8% (projected estimate)",
+    "projected_cwebench_needs_human_routing_range_apps": "4-28% (projected estimate; standalone libraries route public-API findings to needs_human by design)"
+  },
+  "sensitivity_denominators": {
+    "with_build_failures_as_misses_N109": {
+      "N": 109,
+      "file_or_method": {
+        "n": 66,
+        "pct": 60.6
+      },
+      "exact_method": {
+        "n": 59,
+        "pct": 54.1
+      }
+    },
+    "with_build_failures_and_deferred_as_misses_N111": {
+      "N": 111,
+      "file_or_method": {
+        "n": 66,
+        "pct": 59.5
+      },
+      "exact_method": {
+        "n": 59,
+        "pct": 53.2
+      }
+    }
+  },
+  "excluded_from_benchmark": {
+    "non_scorable_no_production_oracle": 9,
+    "build_or_prepare_failed": 5,
+    "deferred_not_yet_run": 2,
+    "note": "disclosed in KNOWN_ISSUES.md; benchmark denominator = scorable projects only, per standard practice"
+  },
+  "baseline_comparison": {
+    "matched_set_n": 88,
+    "basis": "identical cap-off + path + verified True-CVE recall",
+    "r1v2": {
+      "file_or_method": {
+        "n": 55,
+        "pct": 62.5
+      },
+      "exact_method": {
+        "n": 50,
+        "pct": 56.8
+      },
+      "avg_candidates_per_project": 185.1
+    },
+    "prior_static_engine": {
+      "file_or_method": {
+        "n": 40,
+        "pct": 45.5
+      },
+      "exact_method": {
+        "n": 37,
+        "pct": 42.0
+      },
+      "avg_candidates_per_project": 530.9
+    },
+    "delta_pts": {
+      "file_or_method": "+17.0",
+      "exact_method": "+14.8"
+    },
+    "candidate_volume_reduction": "2.9x fewer candidates per project"
+  },
+  "appendix": "See APPENDIX.md for plain-English explanations of pipeline stages, empirical P2->P5 integer fractions, Stage-1 reconciliation, capped vs. uncapped pools, and harness fixes."
+}

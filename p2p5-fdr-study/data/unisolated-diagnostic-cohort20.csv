@@ -1,0 +1,21 @@
+slug,cve,cwe,project_mode,project_methods,canonical_benchmark_outcome,provenance_source,enumerated_candidates,refuted_candidates,omitted_unresolved_candidates,p5_asserted_alerts,p5_needs_human_alerts,p5_total_alerts,in_cwe_alerts,in_cwe_true_cve_alerts_audited,in_cwe_fp_alerts_audited,true_cve_survived_audited,fdr_in_cwe_dedup_audited,f1_in_cwe_dedup_audited,note
+Graylog2__graylog2-server_CVE-2023-41044_5.1.2,CVE-2023-41044,CWE-22,app,39256,verified_method,run_summary,122,50,5,3,64,67,8,2,6,true,0.857,0.250,
+OWASP__json-sanitizer_CVE-2020-13973_1.2.0,CVE-2020-13973,CWE-79,library,49,verified_method,state_snapshot,7,3,0,0,4,4,3,3,0,true,0.000,1.000,
+SpringSource__spring-security-oauth_CVE-2018-1260_2.3.2.RELEASE,CVE-2018-1260,CWE-94,app,3278,verified_method,state_snapshot,42,21,0,2,19,21,3,3,0,true,0.000,1.000,Upstream oracle defect: c0031-c0033 hit true vulnerable SpelView/WhitelabelApprovalEndpoint (3/3 CWE-94 alerts)
+apache__dubbo_CVE-2021-30180_2.7.9,CVE-2021-30180,CWE-94,app,12871,verified_method,state_snapshot,62,3,12,0,47,47,14,6,8,true,0.889,0.200,
+apache__mina-sshd_CVE-2023-35887_2.9.2,CVE-2023-35887,CWE-22,library,17581,verified_method,run_summary,63,0,1,0,62,62,27,25,2,true,0.667,0.500,
+apache__shiro_CVE-2023-34478_1.11.0,CVE-2023-34478,CWE-22,app,3936,verified_method,run_summary,55,22,4,0,29,29,3,,,true,bounded_0.000_0.667,bounded_0.500_1.000,"Oracle survived among 3 CWE-22 alerts (TP>=1, FP in {0,1,2}); per-alert split not retained in summary log"
+apache__sling-org-apache-sling-xss_CVE-2016-5394_1.0.8,CVE-2016-5394,CWE-79,library,106,verified_method,run_summary,21,6,0,0,15,15,8,6,2,true,0.667,0.500,
+apache__struts_CVE-2020-17530_2.5.25,CVE-2020-17530,CWE-94,app,13213,no_candidate_overlap,state_snapshot,97,33,15,0,49,49,9,0,9,false,1.000,0.000,
+asf__cxf_CVE-2016-6812_3.0.11,CVE-2016-6812,CWE-79,app,46752,verified_method,incomplete_p4_stall,155,,,,,,,,,,,,Stalled in P4 challenge under unisolated harness (125 needs_human + 19 needs_human_flow + 6 in-flight of 155 candidates)
+jenkinsci__docker-commons-plugin_CVE-2022-20617_1.17,CVE-2022-20617,CWE-78,app,214,collateral_other_bug,state_snapshot,24,5,0,0,19,19,1,0,1,false,1.000,0.000,"Collateral-bug exclusion: oracle overlaps c0010/c0012 are missing-authorization (CWE-862), not target CWE-78 CLI injection"
+jenkinsci__perfecto-plugin_CVE-2020-2261_1.17,CVE-2020-2261,CWE-78,app,67,verified_method,state_snapshot,9,2,1,0,6,6,1,1,0,true,0.000,1.000,
+jeremylong__DependencyCheck_CVE-2018-12036_3.1.2,CVE-2018-12036,CWE-22,library,1922,verified_method,state_snapshot,578,397,13,56,112,168,89,19,70,true,0.986,0.028,
+jmrozanec__cron-utils_CVE-2021-41269_9.1.5,CVE-2021-41269,CWE-94,library,654,verified_method,state_snapshot,42,25,0,1,16,17,8,2,6,true,0.857,0.250,
+keycloak__keycloak_CVE-2014-3656_1.0.5.Final,CVE-2014-3656,CWE-79,app,7017,verified_method,state_snapshot,60,12,7,0,41,41,1,1,0,true,0.000,1.000,Upstream oracle defect: c0034 hits true vulnerable RealmsResource#getLoginStatusIframe (1/1 CWE-79 alert)
+spring-cloud__spring-cloud-gateway_CVE-2022-22947_3.0.6,CVE-2022-22947,CWE-94,app,2210,verified_method,state_snapshot,55,15,2,0,38,38,3,1,2,true,0.667,0.500,
+whitesource__curekit_CVE-2022-23082_1.1.3,CVE-2022-23082,CWE-22,library,34,filtered_location_overlap,state_snapshot,14,1,0,0,13,13,1,0,1,false,1.000,0.000,False location overlap refuted in P4; single surviving CWE-22 alert is non-oracle
+wildfly__wildfly_CVE-2018-1047_11.0.0.Final,CVE-2018-1047,CWE-22,app,34843,verified_method,state_snapshot,75,2,6,0,67,67,2,0,2,false,1.000,0.000,Fresh stochastic Stage-1 re-enumeration in cohort pass generated 75 candidates without the canonical c0081 hit
+x-stream__xstream_CVE-2013-7285_1.4.6,CVE-2013-7285,CWE-78,library,2952,collateral_other_bug,run_summary,150,43,1,0,106,106,0,0,0,false,0.000,0.000,Collateral-bug exclusion: 0 CWE-78 alerts emitted; non-CWE-78 parser findings on XStream.java excluded per True-CVE rule
+xwiki__xwiki-rendering_CVE-2023-32070_14.5,CVE-2023-32070,CWE-79,library,4838,verified_file,state_snapshot,43,16,7,0,20,20,5,0,5,false,1.000,0.000,Stage-1 hit c0033/c0034 recalled target file but was omitted at P5 due to pre-fix status=None handling on structural r1.* specs
+xwiki__xwiki-rendering_CVE-2023-37908_14.10.3,CVE-2023-37908,CWE-79,library,6460,no_candidate_overlap,state_snapshot,66,27,12,0,27,27,17,0,17,false,1.000,0.000,
